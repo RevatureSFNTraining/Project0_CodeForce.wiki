@@ -1,4 +1,4 @@
-_**Andrew **_
+_**Andrew**_
 
 What went well: Setting up our GitHub repo and setting our project kanban.
 
