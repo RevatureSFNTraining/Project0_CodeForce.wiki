@@ -47,3 +47,10 @@ What didn't: N/A
 What is next: N/A
 
 ------------------------------------------------------------------------------------
+Rod
+
+What went well : Learning Github, Trailhead
+
+What didn't : None currently
+
+What is next : Review Visual Studio Code, Web Accessibility, CSS
