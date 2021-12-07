@@ -47,7 +47,7 @@ What didn't: N/A
 What is next: N/A
 
 ------------------------------------------------------------------------------------
-Rod
+_**Rod**_
 
 What went well : Learning Github, Trailhead
 
