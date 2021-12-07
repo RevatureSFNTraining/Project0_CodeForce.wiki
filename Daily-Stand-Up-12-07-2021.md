@@ -20,7 +20,7 @@ What is next : Review next Topic
 
 _**Nathaniel**_
 
-What went well: Setting up our GitHub repo and setting our project kanban.
+What went well: Setting up GitHub and Trailblazer accounts
 
 What didn't: Nothing yet
 
