@@ -8,7 +8,7 @@ What is next: Nothing yet
 
 ------------------------------------------------------------------------------------
 
-_**Bailey Kandler**_
+_**Bailey**_
 
 What went well : Taking notes, establishing Github formats for our team
 
