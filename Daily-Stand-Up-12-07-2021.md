@@ -1,4 +1,4 @@
-### _**Andrew**_
+_**Andrew**_
 
 What went well : &emsp; Setting up our GitHub repo and setting our project kanban.
 
@@ -8,7 +8,7 @@ What is next : &emsp;&emsp;&nbsp; Nothing yet
 
 ------------------------------------------------------------------------------------
 
-### _**Bailey**_
+_**Bailey**_
 
 What went well : &emsp; Taking notes, establishing Github formats for our team
 
@@ -18,7 +18,7 @@ What is next : &emsp;&emsp;&nbsp; Review next Topic
 
 ------------------------------------------------------------------------------------
 
-### _**Nathaniel**_
+_**Nathaniel**_
 
 What went well : &emsp; Setting up GitHub and Trailblazer accounts
 
@@ -28,7 +28,7 @@ What is next : &emsp;&emsp;&nbsp; Review yesterday's and today's lectures/notes
 
 ------------------------------------------------------------------------------------
 
-### _**Sean**_
+_**Sean**_
 
 What went well : &emsp; Establishing Github formats & signing up for trailblazer
 
@@ -38,7 +38,7 @@ What is next : &emsp;&emsp;&nbsp; Review next Topic
 
 ------------------------------------------------------------------------------------
 
-### _**Paul**_
+_**Paul**_
 
 What went well : &emsp; Creating/signing up GitHub and trailblazer accounts
 
@@ -47,7 +47,7 @@ What didn't : &emsp;&emsp;&ensp; N/A
 What is next : &emsp;&emsp;&nbsp; N/A
 
 ------------------------------------------------------------------------------------
-### _**Rod**_
+_**Rod**_
 
 What went well : &emsp; Learning Github, Trailhead
 
