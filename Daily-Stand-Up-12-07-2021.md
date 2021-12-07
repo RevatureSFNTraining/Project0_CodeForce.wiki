@@ -30,7 +30,7 @@ What is next : &emsp;&emsp;&nbsp; Review yesterday's and today's lectures/notes
 
 ### _**Sean**_
 
-What went well : &emsp; establishing Github formats & signing up for trailblazer
+What went well : &emsp; Establishing Github formats & signing up for trailblazer
 
 What didn't : &emsp;&emsp;&ensp; None currently
 
