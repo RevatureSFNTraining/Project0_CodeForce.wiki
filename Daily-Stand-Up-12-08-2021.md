@@ -38,15 +38,6 @@ What is next : &emsp;&emsp;&nbsp; start working on the wireframe for p 0-1, rese
 
 ------------------------------------------------------------------------------------
 
-_**Paul**_
-
-What went well : &emsp; 
-
-What didn't : &emsp;&emsp;&ensp; 
-
-What is next : &emsp;&emsp;&nbsp; 
-
-------------------------------------------------------------------------------------
 _**Rod**_
 
 What went well : &emsp; Editing AboutMe page, got a Trailhead badge, reviewed notes on Github, read JavaScript examples on w3
