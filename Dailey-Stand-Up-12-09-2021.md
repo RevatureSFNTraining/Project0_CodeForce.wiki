@@ -38,15 +38,6 @@ What is next : &emsp;&emsp;&nbsp; Today will be the trailmixes
 
 ------------------------------------------------------------------------------------
 
-_**Paul**_
-
-What went well : &emsp; 
-
-What didn't : &emsp;&emsp;&ensp; 
-
-What is next : &emsp;&emsp;&nbsp; 
-
-------------------------------------------------------------------------------------
 _**Rod**_
 
 What went well : &emsp; JS notes, calculator coding challenge, wireframe P0, trailhead quick start: lws, trailhead - lwc oss
