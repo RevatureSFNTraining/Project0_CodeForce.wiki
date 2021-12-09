@@ -49,7 +49,7 @@ What is next : &emsp;&emsp;&nbsp;
 ------------------------------------------------------------------------------------
 _**Rod**_
 
-What went well : &emsp; S notes, calculator coding challenge, wireframe P0, trailhead quick start: lws, trailhead - lwc oss
+What went well : &emsp; JS notes, calculator coding challenge, wireframe P0, trailhead quick start: lws, trailhead - lwc oss
 
 What didn't : &emsp;&emsp;&ensp; none
 
