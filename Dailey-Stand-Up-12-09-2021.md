@@ -49,8 +49,8 @@ What is next : &emsp;&emsp;&nbsp;
 ------------------------------------------------------------------------------------
 _**Rod**_
 
-What went well : &emsp; 
+What went well : &emsp; S notes, calculator coding challenge, wireframe P0, trailhead quick start: lws, trailhead - lwc oss
 
-What didn't : &emsp;&emsp;&ensp; 
+What didn't : &emsp;&emsp;&ensp; none
 
-What is next : &emsp;&emsp;&nbsp; 
+What is next : &emsp;&emsp;&nbsp; LWC lecture, P0 coding
