@@ -43,4 +43,4 @@ What went well : &emsp; Saleforce Lightning Design System, asyncrounous javascri
 
 What didn't : &emsp;&emsp;&ensp; Revature pro was locked all weekend
 
-What is next : &emsp;&emsp;&nbsp; quizzes
+What is next : &emsp;&emsp;&nbsp; quizzes, P0
