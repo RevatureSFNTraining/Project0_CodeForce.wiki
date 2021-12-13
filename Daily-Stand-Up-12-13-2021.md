@@ -39,8 +39,8 @@ What is next : &emsp;&emsp;&nbsp; review more uses for slds and go over previous
 ------------------------------------------------------------------------------------
 _**Rod**_
 
-What went well : &emsp; 
+What went well : &emsp; Saleforce Lightning Design System, asyncrounous javascript, debugging and error handling
 
-What didn't : &emsp;&emsp;&ensp; 
+What didn't : &emsp;&emsp;&ensp; Revature pro was locked all weekend
 
-What is next : &emsp;&emsp;&nbsp; 
+What is next : &emsp;&emsp;&nbsp; quizzes
