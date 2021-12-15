@@ -2,9 +2,9 @@ _**Andrew**_
 
 Working On : &emsp; 
 
-Roadblocks : &emsp;&emsp;&ensp; 
+Roadblocks : &emsp;&nbsp; 
 
-Continuing : &emsp;&emsp;&nbsp; 
+Continuing : &emsp;&ensp; 
 
 ------------------------------------------------------------------------------------
 
@@ -20,11 +20,11 @@ Continuing : &emsp;&ensp; Continue to review material, work on Project 0
 
 _**Nathaniel**_
 
-Working On : &emsp; 
+Working On : &emsp; finished up project 0 part 1, qc, 1 on 1
 
-Roadblocks : &emsp;&emsp;&ensp; 
+Roadblocks : &emsp;&nbsp; nothing
 
-Continuing : &emsp;&emsp;&nbsp; 
+Continuing : &emsp;&ensp; project 0 part 2, more studying
 
 ------------------------------------------------------------------------------------
 
@@ -32,9 +32,9 @@ _**Sean**_
 
 Working On : &emsp; 
 
-Roadblocks : &emsp;&emsp;&ensp; 
+Roadblocks : &emsp;&nbsp; 
 
-Continuing : &emsp;&emsp;&nbsp; 
+Continuing : &emsp;&ensp;  
 
 ------------------------------------------------------------------------------------
 
@@ -42,6 +42,6 @@ _**Rod**_
 
 Working On : &emsp; 
 
-Roadblocks : &emsp;&emsp;&ensp; 
+Roadblocks : &emsp;&nbsp; 
 
-Continuing : &emsp;&emsp;&nbsp; 
+Continuing : &emsp;&ensp;  
