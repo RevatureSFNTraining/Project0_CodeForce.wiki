@@ -40,8 +40,8 @@ Continuing : &emsp;&ensp; Working on CSS for P0
 
 _**Rod**_
 
-Working On : &emsp; 
+Working On : &emsp; QC, 1 on 1, P0
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; some verbal questions
 
-Continuing : &emsp;&ensp;  
+Continuing : &emsp;&ensp;  lecture, P0
