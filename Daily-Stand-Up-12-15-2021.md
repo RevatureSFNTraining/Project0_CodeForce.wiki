@@ -1,10 +1,10 @@
 _**Andrew**_
 
-Working On : &emsp; 
+Working On : &emsp; did qc well, working on project
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; project is not working correctly as it should
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; recreate the entire app to fix the problem
 
 ------------------------------------------------------------------------------------
 
@@ -30,11 +30,11 @@ Continuing : &emsp;&ensp; project 0 part 2, more studying
 
 _**Sean**_
 
-Working On : &emsp; 
+Working On : &emsp; QC, and working on JS & HTML for project-0
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; Lots of errors when making the JS for Project-0, got them resolved
 
-Continuing : &emsp;&ensp;  
+Continuing : &emsp;&ensp; Working on CSS for P0
 
 ------------------------------------------------------------------------------------
 
