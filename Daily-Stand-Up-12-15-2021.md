@@ -12,9 +12,9 @@ _**Bailey**_
 
 Working On : &emsp; Finishing up part 1 for Project 0, reviewing next material
 
-Roadblocks : &emsp;&emsp;&ensp; Some minor problems on the project (importing images)
+Roadblocks : &emsp;&ensp; Some minor problems on the project (importing images)
 
-Continuing : &emsp;&emsp;&nbsp; Continue to review material, work on Project 0
+Continuing : &emsp;&nbsp; Continue to review material, work on Project 0
 
 ------------------------------------------------------------------------------------
 
