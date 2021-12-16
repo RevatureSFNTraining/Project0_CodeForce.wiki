@@ -40,8 +40,8 @@ Continuing : &emsp;&ensp; security in salesforce & finishing the CSS for P-0
 
 _**Rod**_
 
-Working On : &emsp; 
+Working On : &emsp; lecture, reading notes, P0-2
 
-Roadblocks : &emsp;&nbsp; 
+Roadblocks : &emsp;&nbsp; health
 
-Continuing : &emsp;&ensp; 
+Continuing : &emsp;&ensp; lecture videos, reading notes, p0-2, trailhead - PD1 trail mix
